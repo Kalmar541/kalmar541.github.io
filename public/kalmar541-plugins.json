@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-19",
+  "plugins": [
+    {
+      "name": "com.kalmar541.pool",
+      "displayName": "Kalmar541 Pool",
+      "repo": "https://github.com/Kalmar541/pool.git",
+      "namespace": "kalmar541.Pool",
+      "summary": "Object pooling для Unity: SimplePool для одного префаба и CollectionPool для набора префабов по ключу.",
+      "useWhen": [
+        "объекты часто создаются и удаляются: UI-ячейки, VFX, снаряды, блоки, враги",
+        "нужно переиспользовать экземпляры вместо Instantiate/Destroy",
+        "нужен пул нескольких префабов с доступом по string/enum-ключу"
+      ],
+      "requires": [],
+      "docs": "Documentation~/AGENTS.md"
+    }
+  ]
+}
