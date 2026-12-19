@@ -15,6 +15,24 @@
       ],
       "requires": [],
       "docs": "Documentation~/AGENTS.md"
+    },
+    {
+      "name": "com.kalmar541.viewport",
+      "displayName": "Kalmar541 Viewport",
+      "repo": "https://github.com/Kalmar541/viewport.git",
+      "namespace": "kalmar541.Viewports",
+      "summary": "Система окон и UI-представлений: Window, ViewportHandler, переходы и UI-элементы.",
+      "useWhen": [
+        "нужны окна/попапы с открытием, закрытием и стеком активных окон",
+        "нужен менеджер окон через Zenject",
+        "нужны готовые переходы открытия/закрытия и кнопка с throttling"
+      ],
+      "requires": [
+        "Zenject",
+        "NaughtyAttributes",
+        "DOTween"
+      ],
+      "docs": "Documentation~/AGENTS.md"
     }
   ]
 }
