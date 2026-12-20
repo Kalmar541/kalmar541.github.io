@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "plugins": [
     {
       "name": "com.kalmar541.pool",
@@ -31,6 +31,23 @@
         "Zenject",
         "NaughtyAttributes",
         "DOTween"
+      ],
+      "docs": "Documentation~/AGENTS.md"
+    },
+    {
+      "name": "com.kalmar541.scenes",
+      "displayName": "Kalmar541 Scene Manager",
+      "repo": "https://github.com/Kalmar541/scenes.git",
+      "namespace": "kalmar541.Scenes",
+      "summary": "Система загрузки сцен: асинхронная загрузка, экран загрузки, ожидание процессов сцены через Zenject.",
+      "useWhen": [
+        "нужна загрузка сцен с прогрессом и экраном загрузки",
+        "нужно дождаться внутренних процессов загруженной сцены",
+        "нужна генерация enum SceneStorage из Build Settings"
+      ],
+      "requires": [
+        "UniTask",
+        "Zenject"
       ],
       "docs": "Documentation~/AGENTS.md"
     }
