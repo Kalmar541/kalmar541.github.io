@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-23",
   "plugins": [
     {
       "name": "com.kalmar541.pool",
@@ -48,6 +48,22 @@
       "requires": [
         "UniTask",
         "Zenject"
+      ],
+      "docs": "Documentation~/AGENTS.md"
+    },
+    {
+      "name": "com.kalmar541.audio",
+      "displayName": "Kalmar541 Audio",
+      "repo": "https://github.com/Kalmar541/audio.git",
+      "namespace": "kalmar541.Audio",
+      "summary": "Аудио-система с пулингом: SoundEmitter из пула, лимит экземпляров на звук (MaxInstances, дефолт 20), троттлинг частых звуков, builder SoundPlayer.",
+      "useWhen": [
+        "много звуков играет одновременно и нужен лимит экземпляров на звук",
+        "частые/скорострельные звуки нужен троттлинг против аудио-спама",
+        "нужно переиспользовать аудио-эмиттеры из пула вместо Instantiate/Destroy"
+      ],
+      "requires": [
+        "com.kalmar541.pool"
       ],
       "docs": "Documentation~/AGENTS.md"
     }
