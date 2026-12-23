@@ -66,6 +66,23 @@
         "com.kalmar541.pool"
       ],
       "docs": "Documentation~/AGENTS.md"
+    },
+    {
+      "name": "com.kalmar541.saving",
+      "displayName": "Kalmar541 Saving",
+      "repo": "https://github.com/Kalmar541/saving.git",
+      "namespace": "kalmar541.SaveService",
+      "summary": "Система сохранений: сессии с типизированными данными, снимки состояния и откат к ним, шифрование AES, редакторское окно и JSON-провайдер на Newtonsoft.Json.",
+      "useWhen": [
+        "нужно сохранять состояние игры по сессиям/слотам",
+        "нужны типизированные данные с созданием по требованию через агрегатор",
+        "нужны снимки состояния сессии и откат к ним",
+        "нужен JSON-файл сохранения и/или простое шифрование файла"
+      ],
+      "requires": [
+        "Zenject"
+      ],
+      "docs": "Documentation~/AGENTS.md"
     }
   ]
 }
